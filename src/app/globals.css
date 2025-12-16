@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-scrolling-text {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+    will-change: transform;
+}
+
+.animate-scrolling-text:hover {
+    animation-play-state: paused;
+}
+
+/* ===== Global Variables ===== */
+:root {
+    --background: #ffffff;
+    --foreground: #000000;
+    --primary: #000000;
+    /* Black in light mode */
+    --accent: #ffffff;
+    /* White text */
+    --section-bg: #f5f5f5;
+}
+
+/* ===== Light Mode ===== */
+html.light {
+    --background: #ffffff;
+    --foreground: #000000;
+    --navbar-bg: #ffffff;
+    --navbar-text: #000000;
+    --primary: #000000;
+    /* Black button bg */
+    --accent: #ffffff;
+    /* White text */
+}
+
+/* ===== Dark Mode ===== */
+html.dark {
+    --background: #0d0d0d;
+    --foreground: #ffffff;
+    --navbar-bg: #0d0d0d;
+    --navbar-text: #ffffff;
+    --primary: #ffffff;
+    /* White button bg */
+    --accent: #000000;
+    /* Black text */
+}
+
+/* ===== Global Styles ===== */
+body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Poppins', sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ===== Buttons ===== */
+button {
+    background-color: var(--primary);
+    color: var(--accent);
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    transform: scale(1.05);
+}
